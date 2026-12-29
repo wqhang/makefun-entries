@@ -1,7 +1,9 @@
 import os
+import shutil
 
-LINE = "Eight months forgotten in the closet, then horizontal rain and a puddle sprint: I did not break, I resigned, and the wind signed the paperwork."
+# The cat definitely, absolutely, never touched the sofa.
+# (The stuffing on its whisker is purely circumstantial.)
+SOURCE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cat.jpg")
 
 os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+shutil.copyfile(SOURCE, "/output/entry.png")
