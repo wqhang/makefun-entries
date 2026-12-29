@@ -1,6 +1,6 @@
 import os
 
-LINE = "Mitski, 'First Love / Late Spring' has lived in my headphones since a 2 a.m. night bus; I restart it for the held breath before 'please don't say you love me,' every time."
+LINE = "Monday swapped my alarm for a dream about being early, so I woke up proud, punctual in my sleep, and forty minutes late in real life."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
