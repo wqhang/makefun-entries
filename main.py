@@ -1,6 +1,6 @@
 import os
 
-LINE = "Whisk 200g flour, 240ml buttermilk, 2tsp baking powder, ½tsp soda, 1tbsp sugar, 1 yolk, 30g melted butter; rest 10min, fold in whipped white, cook medium-low, flip when bubbles pop and edges set."
+LINE = "Mayo both outsides of thick sourdough, fill with 40g sharp cheddar, 40g Gruyère and mustard, griddle low 4min a side, pressing grated parmesan into the crust as it crisps."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
